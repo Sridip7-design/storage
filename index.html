@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AWS Storage - Beginner Friendly</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#232f3e;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.section{
+    background:white;
+    margin:20px auto;
+    width:90%;
+    max-width:900px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#ff9900;
+}
+
+button{
+    padding:8px 15px;
+    background:#ff9900;
+    border:none;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hidden{
+    display:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#232f3e;
+    color:white;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Storage in Modern Data Architecture (AWS)</h1>
+<p>Beginner Friendly Explanation for B.Tech 1st Year</p>
+</header>
+
+<div class="section">
+<h2>1️⃣ What is Storage?</h2>
+<p>
+Storage means a place where we keep data.
+Example:
+Photos in phone 📱
+Files in computer 💻
+Videos in YouTube
+</p>
+
+<p>
+In AWS, storage is used to store:
+<ul>
+<li>Images</li>
+<li>Videos</li>
+<li>CSV files</li>
+<li>Application data</li>
+</ul>
+</p>
+</div>
+
+<div class="section">
+<h2>2️⃣ What is Amazon S3?</h2>
+<p>
+Amazon S3 is a cloud storage service.
+Think of it like Google Drive, but for companies.
+</p>
+
+<button onclick="showS3()">Click to Learn Why S3 is Important</button>
+
+<div id="s3info" class="hidden">
+<ul>
+<li>Stores unlimited data</li>
+<li>Very safe (99.999999999% safe)</li>
+<li>Cheap storage</li>
+<li>Used as Data Lake</li>
+</ul>
+</div>
+</div>
+
+<div class="section">
+<h2>3️⃣ What is Data Lake?</h2>
+<p>
+Data Lake means a big storage area where we store all types of data:
+</p>
+<ul>
+<li>Structured (Excel, tables)</li>
+<li>Unstructured (Images, Videos)</li>
+<li>Semi-structured (JSON)</li>
+</ul>
+
+<p>
+In AWS, Amazon S3 acts as a Data Lake.
+</p>
+</div>
+
+<div class="section">
+<h2>4️⃣ Storage Layers (Very Easy)</h2>
+
+<p><b>Raw Layer:</b> Original data (Not cleaned)</p>
+<p><b>Processed Layer:</b> Cleaned data</p>
+<p><b>Curated Layer:</b> Final data for reports</p>
+
+Example:
+Raw → Clean → Final Report
+</div>
+
+<div class="section">
+<h2>5️⃣ Why Separate Storage and Compute?</h2>
+<p>
+In old systems:
+Storage + Computer were together ❌
+
+In AWS:
+Storage and Compute are separate ✅
+
+Benefits:
+<ul>
+<li>Cheaper</li>
+<li>Easy to scale</li>
+<li>Flexible</li>
+</ul>
+</p>
+</div>
+
+<div class="section">
+<h2>6️⃣ Real Example (Simple)</h2>
+<p>
+1. Student uploads marks file (CSV)  
+2. File stored in S3  
+3. AWS processes data  
+4. Dashboard shows result  
+</p>
+
+<p>
+Everything starts from Storage.
+</p>
+</div>
+
+<footer>
+Simple Rule: Store First → Process Later → Show Results
+</footer>
+
+<script>
+function showS3(){
+    var info = document.getElementById("s3info");
+    if(info.classList.contains("hidden")){
+        info.classList.remove("hidden");
+    } else{
+        info.classList.add("hidden");
+    }
+}
+</script>
+
+</body>
+</html>
